@@ -1,0 +1,14 @@
+flutter:
+  assets:
+    - assets/data/contacts.json
+    - assets/data/emergency.json
+    - assets/data/health.json
+    - assets/data/schools.json
+    - assets/data/services.json
+    #صور
+assets:
+    - assets/images/
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.0.0
